@@ -1,0 +1,8 @@
+/.bsp/
+**/.bloop
+**/metals.sbt
+sbt-launch.jar
+.metals
+.vscode
+target/
+days/**/input*.txt
