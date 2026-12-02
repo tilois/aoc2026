@@ -18,6 +18,7 @@ lazy val root = (project in file("."))
   )
 
 lazy val day01 = dayProject( 1, "Dusty Shed")
+lazy val day02 = dayProject( 2, "Fulminating Farmland")
 
 def dayProject(day: Int, title: String = ""): Project = Project.apply(f"day_$day%02d", file(f"days/$day%02d"))
   .settings(
@@ -28,6 +29,6 @@ def dayProject(day: Int, title: String = ""): Project = Project.apply(f"day_$day
       kyoSystem,
       munit % Test,
     )
-  )
+  ).enablePlugins(SbtKyoTestPlugin)
 
 // See https://www.scala-sbt.org/1.x/docs/Using-Sonatype.html for instructions on how to publish to Sonatype.
